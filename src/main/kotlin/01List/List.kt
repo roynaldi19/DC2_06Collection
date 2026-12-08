@@ -6,9 +6,7 @@ fun main() {
     val stringList = listOf("Dicoding", "Indonesia", "Dico", "Coding")
     val anyList = listOf('a', "Kotlin", 3, true)
 
-    println(numberList)
-    println(charList)
-    println(stringList)
     println(anyList)
     println(anyList[1])
+    println(anyList.size)
 }

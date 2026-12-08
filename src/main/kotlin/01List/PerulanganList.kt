@@ -7,6 +7,8 @@ fun main() {
         println(name)
     }
 
+    println()
+
     for (name in nameList) {
         if (name == "Dicoding") {
             println("HappyCoding")

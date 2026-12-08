@@ -4,7 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="27d8095e-1785-48e4-84b1-a672102e5a04" name="Changes" comment="update jan 26" />
+    <list default="true" id="27d8095e-1785-48e4-84b1-a672102e5a04" name="Changes" comment="update jan 26">
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/04CollectionsOperations/drop.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/04CollectionsOperations/slice.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/04CollectionsOperations/take.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/01List/List.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/01List/List.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/01List/PerulanganList.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/01List/PerulanganList.kt" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -18,6 +25,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Kotlin Class" />
         <option value="Kotlin File" />
       </list>
     </option>
@@ -25,25 +33,84 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "roynaldi19"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;roynaldi19&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/roynaldi19/DC1_04Collection.git",
-    "accountId": "26705be9-9dd0-4a97-bd9a-8106cba5d19b"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/roynaldi19/DC2_06Collection.git&quot;,
+    &quot;accountId&quot;: &quot;2c0140d0-6c92-4123-b5be-876e725b7b62&quot;
   }
-}]]></component>
+}</component>
   <component name="GradleScriptDefinitionsStorage" workingDir="$PROJECT_DIR$" gradleHome="C:\Users\Ryo\.gradle\wrapper\dists\gradle-7.1-bin\4pslxx9lrxt5svtz5wbnb6tkz\gradle-7.1" javaHome="C:\Users\Ryo\.jdks\corretto-1.8.0_472" gradleVersion="7.1" />
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
-}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000211350932025" />
+      <entry key="MS500" value="1.116145084281364" />
+      <entry key="S2" value="1.583781339047958" />
+      <entry key="S5" value="1.8063063560954926" />
+      <entry key="S10" value="1.8979460505924877" />
+      <entry key="S30" value="1.976633334625053" />
+      <entry key="S60" value="2.1363470926420662" />
+      <entry key="M2" value="2.5462696661698843" />
+      <entry key="M5" value="3.1942511921426466" />
+      <entry key="M10" value="3.546000486130423" />
+      <entry key="M15" value="3.6846530674078197" />
+      <entry key="M30" value="3.8356201055166936" />
+      <entry key="H1" value="3.9160610672686365" />
+      <entry key="H2" value="3.957583898154535" />
+      <entry key="H4" value="3.9786790945156976" />
+      <entry key="D1" value="3.99643073897951" />
+      <entry key="W1" value="3.999489717854509" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="8.926951155072255E-248" />
+      <entry key="MS500" value="3.891711446107577E-50" />
+      <entry key="S2" value="4.441556161337885E-13" />
+      <entry key="S5" value="1.145550035639372E-5" />
+      <entry key="S10" value="0.0033845975176368783" />
+      <entry key="S30" value="0.15014205088098898" />
+      <entry key="S60" value="0.3874816782696451" />
+      <entry key="M2" value="0.6224962989617003" />
+      <entry key="M5" value="0.8516019574662971" />
+      <entry key="M10" value="1.215140785254931" />
+      <entry key="M15" value="1.6558695443795823" />
+      <entry key="M30" value="2.659070306202943" />
+      <entry key="H1" value="3.5831668234249796" />
+      <entry key="H2" value="4.2159222223681905" />
+      <entry key="H4" value="4.5869327442401415" />
+      <entry key="D1" value="4.928036047482893" />
+      <entry key="W1" value="4.989640306754873" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.04181023671878413" />
+      <entry key="MS500" value="0.5444342733867323" />
+      <entry key="S2" value="1.1999838403952137" />
+      <entry key="S5" value="1.5931431056991976" />
+      <entry key="S10" value="1.7809877037833897" />
+      <entry key="S30" value="2.0792248937281514" />
+      <entry key="S60" value="2.495151062436309" />
+      <entry key="M2" value="3.1508463614148097" />
+      <entry key="M5" value="4.03673691306596" />
+      <entry key="M10" value="4.755342405138288" />
+      <entry key="M15" value="5.335780254436685" />
+      <entry key="M30" value="6.491363992438519" />
+      <entry key="H1" value="7.4971332210528905" />
+      <entry key="H2" value="8.172312169401538" />
+      <entry key="H4" value="8.564972020693554" />
+      <entry key="D1" value="8.924353597659946" />
+      <entry key="W1" value="8.989113685885819" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="252P3A5dVSPNBxdQ5NrNYdsmtLV" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -60,6 +127,15 @@
     "Gradle.DC1_04Collection [:01PenggunaanDataClass.CopyDataKt.main()].executor": "Run",
     "Gradle.DC1_04Collection [:02Set.PerulanganSetKt.main()].executor": "Run",
     "Gradle.DC1_04Collection [:03Map.MapKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:01List.ListKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:01List.PerulanganListKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:02Set.MutableSetKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:02Set.SetKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:03Map.PerulanganMapKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:04CollectionsOperations.DropKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:04CollectionsOperations.FilterFilterNotKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:04CollectionsOperations.SliceKt.main()].executor": "Run",
+    "Gradle.DC2_06Collection [:04CollectionsOperations.TakeKt.main()].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -85,37 +161,37 @@
       <recent name="01PenggunaanDataClass" />
     </key>
   </component>
-  <component name="RunManager" selected="Kotlin.DestructuringDeclarationsKt">
-    <configuration name="CopyDataKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="00PenggunaanDataClass.CopyDataKt" />
+  <component name="RunManager" selected="Kotlin.DistinctKt">
+    <configuration name="DistinctKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="04CollectionsOperations.DistinctKt" />
       <module name="DC1_04Collection.main" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DestructuringDeclarationsKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="00PenggunaanDataClass.DestructuringDeclarationsKt" />
+    <configuration name="DropKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="04CollectionsOperations.DropKt" />
       <module name="DC1_04Collection.main" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MapKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="03Map.MapKt" />
+    <configuration name="FilterFilterNotKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="04CollectionsOperations.FilterFilterNotKt" />
       <module name="DC1_04Collection.main" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="PerulanganListKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="01List.PerulanganListKt" />
+    <configuration name="SliceKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="04CollectionsOperations.SliceKt" />
       <module name="DC1_04Collection.main" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="PerulanganSetKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="02Set.PerulanganSetKt" />
+    <configuration name="TakeKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="04CollectionsOperations.TakeKt" />
       <module name="DC1_04Collection.main" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -123,18 +199,18 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Kotlin.DestructuringDeclarationsKt" />
-        <item itemvalue="Kotlin.CopyDataKt" />
-        <item itemvalue="Kotlin.MapKt" />
-        <item itemvalue="Kotlin.PerulanganSetKt" />
-        <item itemvalue="Kotlin.PerulanganListKt" />
+        <item itemvalue="Kotlin.DistinctKt" />
+        <item itemvalue="Kotlin.SliceKt" />
+        <item itemvalue="Kotlin.TakeKt" />
+        <item itemvalue="Kotlin.DropKt" />
+        <item itemvalue="Kotlin.FilterFilterNotKt" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.138" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
